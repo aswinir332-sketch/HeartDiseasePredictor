@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/card_background"
+            android:elevation="6dp"
+            android:layout_marginBottom="32dp">
+
+            <!-- Age -->
+            <EditText
+                android:id="@+id/ageInput"
+                android:hint="Age"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Sex -->
+            <EditText
+                android:id="@+id/sexInput"
+                android:hint="Sex (1=Male, 0=Female)"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Chest Pain -->
+            <EditText
+                android:id="@+id/cpInput"
+                android:hint="Chest Pain Type (0–3)"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Cholesterol -->
+            <EditText
+                android:id="@+id/cholInput"
+                android:hint="Cholesterol (mg/dL)"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Max Heart Rate -->
+            <EditText
+                android:id="@+id/thalachInput"
+                android:hint="Max Heart Rate"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Exercise Induced Angina -->
+            <EditText
+                android:id="@+id/exangInput"
+                android:hint="Exercise Angina (1=Yes, 0=No)"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Thal -->
+            <EditText
+                android:id="@+id/thalInput"
+                android:hint="Thal (1=Normal, 2=Fixed, 3=Reversible)"
+                android:inputType="numberDecimal"
+                style="@style/InputFieldStyle" />
+
+            <!-- Predict Button -->
+            <Button
+                android:id="@+id/predictBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Predict"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:backgroundTint="#009688"
+                android:padding="14dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Result Text -->
+            <TextView
+                android:id="@+id/resultTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Prediction will appear here"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:gravity="center"
+                android:padding="12dp"
+                android:background="#E0F2F1"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

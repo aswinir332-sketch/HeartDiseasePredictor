@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Heart Disease Predictor</string>
+    <string name="app_title">❤️ Heart Disease Predictor</string>
+
+    <!-- Login/Signup -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_signup">Don’t have an account? Sign Up</string>
+    <string name="btn_login_redirect">Already have an account? Login</string>
+
+    <!-- Input Hints (7 input features) -->
+    <string name="hint_age">Age</string>
+    <string name="hint_sex">Sex (1 = Male, 0 = Female)</string>
+    <string name="hint_cp">Chest Pain Type (0–3)</string>
+    <string name="hint_chol">Cholesterol Level (mg/dL)</string>
+    <string name="hint_thalach">Max Heart Rate Achieved</string>
+    <string name="hint_exang">Exercise-Induced Angina (1 = Yes, 0 = No)</string>
+    <string name="hint_thal">Thal (1 = Normal, 2 = Fixed, 3 = Reversible)</string>
+
+    <!-- Button -->
+    <string name="btn_predict">Predict</string>
+
+    <!-- Results -->
+    <string name="high_risk">⚠️ High Risk of Heart Disease</string>
+    <string name="low_risk">✅ Low Risk of Heart Disease</string>
+    <string name="result_default">Prediction result will appear here</string>
+
+    <!-- Toasts & Errors -->
+    <string name="error_toast">Please fill in all fields correctly.</string>
+</resources>

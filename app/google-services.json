@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433580611295",
+    "project_id": "heartdiseasepredictor-24441",
+    "storage_bucket": "heartdiseasepredictor-24441.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433580611295:android:85e2934846ec5e38fe3b6a",
+        "android_client_info": {
+          "package_name": "com.example.heartdiseasepredictor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKVFgTY_KvppLuoOS-vkSex-7q8K1gicY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
